@@ -36,9 +36,13 @@
 
 #<src>                                    <mnt_point>     <type>  <mnt_flags and options>                            <fs_mgr_flags>
 system                                     /system         ext4    ro,barrier=1,discard                                 wait,logical
+system                                     /system         erofs   ro                                                   wait,logical
 system_ext                                 /system_ext     ext4    ro,barrier=1,discard                                 wait,logical
+system_ext                                 /system_ext     erofs   ro                                                   wait,logical
 product                                    /product        ext4    ro,barrier=1,discard                                 wait,logical
+product                                    /product        erofs   ro                                                   wait,logical
 vendor                                     /vendor         ext4    ro,barrier=1,discard                                 wait,logical
+vendor                                     /vendor         erofs   ro                                                   wait,logical
 /dev/block/bootdevice/by-name/metadata     /metadata       ext4    noatime,nosuid,nodev,discard                         wait,formattable,wrappedkey
 /dev/block/bootdevice/by-name/userdata     /data           f2fs    noatime,nosuid,nodev,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt,checkpoint_merge    latemount,wait,formattable,fileencryption=ice,wrappedkey,keydirectory=/metadata/vold/metadata_encryption
 /dev/block/bootdevice/by-name/misc         /misc           emmc    defaults                                             defaults
