@@ -34,9 +34,6 @@ OF_HIDE_NOTCH := 1
 OF_CLOCK_POS := 1
 OF_USE_LOCKSCREEN_BUTTON := 1
 
-# number of list options before scrollbar creation
-OF_OPTIONS_LIST_NUM := 8
-
 # build all the partition tools
 OF_ENABLE_ALL_PARTITION_TOOLS := 1
 
